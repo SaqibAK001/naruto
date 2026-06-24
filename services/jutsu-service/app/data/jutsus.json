@@ -1,0 +1,194 @@
+[
+  {
+    "name": "Fireball Jutsu",
+    "sequence": ["snake", "ram", "monkey", "boar", "horse", "tiger"],
+    "animation_url": "/animations/fireball.jpg",
+    "description": "Fire Style: Great Fireball"
+  },
+  {
+    "name": "Shadow Clone",
+    "sequence": ["ram", "snake", "tiger"],
+    "animation_url": "/animations/shadow_clone.jpg",
+    "description": "Shadow Clone Technique"
+  },
+  {
+    "name": "Phoenix Flower Jutsu",
+    "sequence": ["rat", "tiger", "dog", "ox", "rabbit", "tiger"],
+    "animation_url": "",
+    "description": "Fire Style: Phoenix Flower"
+  },
+  {
+    "name": "Fire Dragon Flame Bullet",
+    "sequence": ["snake", "dragon", "rabbit", "tiger"],
+    "animation_url": "",
+    "description": "Fire Style: Fire Dragon Flame Bullet"
+  },
+  {
+    "name": "Ash Pile Burning",
+    "sequence": ["snake", "rat", "tiger"],
+    "animation_url": "",
+    "description": "Fire Style: Ash Pile Burning"
+  },
+  {
+    "name": "Fire Phoenix Sage Flower",
+    "sequence": ["rat", "tiger", "dog", "rabbit"],
+    "animation_url": "",
+    "description": "Fire Style: Fire Phoenix Sage Flower"
+  },
+  {
+    "name": "Chidori",
+    "sequence": ["ox", "rabbit", "monkey"],
+    "animation_url": "",
+    "description": "Lightning Style: Chidori"
+  },
+  {
+    "name": "Lightning Beast Tracking Fang",
+    "sequence": ["tiger", "dog", "dragon"],
+    "animation_url": "",
+    "description": "Lightning Beast Tracking Fang"
+  },
+  {
+    "name": "Lightning Ball",
+    "sequence": ["ox", "snake", "tiger"],
+    "animation_url": "",
+    "description": "Lightning Style: Lightning Ball"
+  },
+  {
+    "name": "Lightning Strike",
+    "sequence": ["bird", "ox", "tiger"],
+    "animation_url": "",
+    "description": "Lightning Style: Lightning Strike"
+  },
+  {
+    "name": "Thunderbolt Jutsu",
+    "sequence": ["rabbit", "bird", "tiger"],
+    "animation_url": "",
+    "description": "Lightning Style: Thunderbolt"
+  },
+  {
+    "name": "Water Dragon",
+    "sequence": ["ox", "monkey", "rabbit", "rat", "boar", "bird"],
+    "animation_url": "",
+    "description": "Water Style: Water Dragon"
+  },
+  {
+    "name": "Chidori",
+    "sequence": ["ox"],
+    "animation_url": "C:/Users/saqib/Desktop/jutsu/chidori.jpg",
+    "description": "Lightning Style: Chidori"
+  },
+  {
+    "name": "Water Shark Bomb",
+    "sequence": ["tiger", "dragon", "ox", "monkey"],
+    "animation_url": "",
+    "description": "Water Style: Water Shark Bomb"
+  },
+  {
+    "name": "Water Prison",
+    "sequence": ["snake", "ox", "ram", "rabbit"],
+    "animation_url": "",
+    "description": "Water Style: Water Prison"
+  },
+  {
+    "name": "Water Bullet",
+    "sequence": ["tiger", "ox", "rabbit"],
+    "animation_url": "",
+    "description": "Water Style: Water Bullet"
+  },
+  {
+    "name": "Water Encampment Wall",
+    "sequence": ["tiger", "rabbit", "rat", "boar"],
+    "animation_url": "",
+    "description": "Water Style: Water Encampment Wall"
+  },
+  {
+    "name": "Hidden Mist",
+    "sequence": ["tiger", "ox", "monkey", "rabbit"],
+    "animation_url": "",
+    "description": "Hidden Mist Technique"
+  },
+  {
+    "name": "Earth Wall",
+    "sequence": ["tiger", "rabbit", "boar", "dog"],
+    "animation_url": "",
+    "description": "Earth Style: Earth Wall"
+  },
+  {
+    "name": "Mud Wall",
+    "sequence": ["tiger", "rabbit", "boar"],
+    "animation_url": "",
+    "description": "Earth Style: Mud Wall"
+  },
+  {
+    "name": "Earth Spear",
+    "sequence": ["snake", "rabbit", "dog"],
+    "animation_url": "",
+    "description": "Earth Style: Earth Spear"
+  },
+  {
+    "name": "Earth Flow River",
+    "sequence": ["snake", "rabbit", "horse"],
+    "animation_url": "",
+    "description": "Earth Style: Earth Flow River"
+  },
+  {
+    "name": "Earth Dragon Bullet",
+    "sequence": ["dragon", "rabbit", "tiger"],
+    "animation_url": "",
+    "description": "Earth Style: Earth Dragon Bullet"
+  },
+  {
+    "name": "Wind Breakthrough",
+    "sequence": ["tiger", "rabbit", "dog"],
+    "animation_url": "",
+    "description": "Wind Style: Breakthrough"
+  },
+  {
+    "name": "Great Breakthrough",
+    "sequence": ["tiger", "rabbit", "dog", "monkey"],
+    "animation_url": "",
+    "description": "Wind Style: Great Breakthrough"
+  },
+  {
+    "name": "Vacuum Sphere",
+    "sequence": ["tiger", "rabbit", "dog", "bird"],
+    "animation_url": "",
+    "description": "Wind Style: Vacuum Sphere"
+  },
+  {
+    "name": "Wind Scythe",
+    "sequence": ["tiger", "rabbit", "bird"],
+    "animation_url": "",
+    "description": "Wind Style: Wind Scythe"
+  },
+  {
+    "name": "Vacuum Blade",
+    "sequence": ["dog", "bird", "tiger"],
+    "animation_url": "",
+    "description": "Wind Style: Vacuum Blade"
+  },
+  {
+    "name": "Wood Dragon",
+    "sequence": ["snake", "rabbit", "dragon"],
+    "animation_url": "",
+    "description": "Wood Style: Wood Dragon"
+  },
+  {
+    "name": "Wood Dome",
+    "sequence": ["rabbit", "snake", "horse"],
+    "animation_url": "",
+    "description": "Wood Style: Wood Dome"
+  },
+  {
+    "name": "Wood Binding",
+    "sequence": ["rabbit", "dog", "snake"],
+    "animation_url": "",
+    "description": "Wood Style: Wood Binding"
+  },
+  {
+    "name": "Wood Spikes",
+    "sequence": ["snake", "rabbit", "tiger"],
+    "animation_url": "",
+    "description": "Wood Style: Wood Spikes"
+  }
+]

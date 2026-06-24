@@ -1,0 +1,4 @@
+# Ignore everything inside these folders
+dataset/train/
+dataset/test/
+dataset/preprocessing/
